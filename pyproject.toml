@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-scan-effect"
+version = "0.1.0"
+description = "Make digital PDFs look like realistic flatbed scans without file-size bloat"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "PyMuPDF>=1.23.0",
+    "Pillow>=10.0.0",
+]
+keywords = ["pdf", "scanner", "scan-effect", "flatbed", "document", "rasterize"]
+
+[project.urls]
+Homepage = "https://pdf2scan.online/en/"
+Documentation = "https://pdf2scan.online/developers"
+Repository = "https://github.com/berkio/pdf-scan-effect"
+
+[project.scripts]
+pdf-scan-effect = "pdf_scan_effect:main"
+
+[tool.setuptools]
+py-modules = ["pdf_scan_effect"]
